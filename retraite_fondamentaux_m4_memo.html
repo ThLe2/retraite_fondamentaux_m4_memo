@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mémo — La retraite complémentaire (AGIRC-ARRCO)</title><style>:root{--prune:#8C1E70;--prune-f:#5E1349;--prune-c:#F4E6EE;--gris:#3C3C3C;--trame:#E8DCE5;--fond:#FAF6F8;--accent:#C77BAA}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--gris);background:var(--fond);line-height:1.5;font-size:15px}
+.bandeau{background:var(--prune-f);color:#fff;padding:22px 28px}.bandeau .marque{font-size:13px;letter-spacing:.04em;opacity:.85}
+.bandeau h1{margin:4px 0 2px;font-size:24px}.bandeau .sous{font-size:14px;opacity:.9}
+main{max-width:920px;margin:0 auto;padding:22px 24px 40px;background:#fff;min-height:60vh}
+h2{color:var(--prune-f);font-size:18px;border-bottom:2px solid var(--prune);padding-bottom:4px;margin:26px 0 12px;page-break-after:avoid}
+table{border-collapse:collapse;width:100%;margin:8px 0 14px;font-size:14px;page-break-inside:avoid}
+th{background:var(--prune-f);color:#fff;text-align:left;padding:7px 9px}td{border:1px solid var(--trame);padding:7px 9px;vertical-align:top}
+tr:nth-child(even) td{background:var(--fond)}
+ul{margin:6px 0 12px;padding-left:22px}li{margin:3px 0}
+.encadre{border-left:5px solid var(--prune);background:var(--prune-c);padding:10px 14px;margin:14px 0;page-break-inside:avoid}
+.encadre b.t{display:block;color:var(--prune-f);margin-bottom:3px}
+.formule{background:var(--prune-f);color:#fff;border-radius:6px;padding:12px 16px;margin:12px 0;font-family:Georgia,serif;font-size:16px;text-align:center}
+.cas{border:1px solid var(--trame);border-radius:6px;padding:12px 16px 6px;margin:16px 0;page-break-inside:avoid}
+.cas h3{margin:0 0 6px;font-size:16px;color:var(--prune-f)}.cas h3 span{display:inline-block;background:var(--prune);color:#fff;border-radius:50%;width:24px;height:24px;text-align:center;line-height:24px;font-size:13px;margin-right:8px}
+.cas .enonce{font-style:italic;margin:0 0 8px}.cas ol,.cas ul{margin:4px 0 8px}
+.resultat{background:var(--prune-c);border-radius:4px;padding:7px 11px;font-weight:700;color:var(--prune-f);margin:6px 0 10px}
+.comm{font-size:14px;margin:6px 0 10px}.comm b{color:var(--prune-f)}
+.btn{display:inline-block;background:var(--prune);color:#fff;text-decoration:none;padding:8px 14px;border-radius:4px;font-size:14px;margin:4px 0 8px}
+.btn:hover{background:var(--prune-f)}
+.source{font-size:12px;color:#8A7A85;margin-top:22px}
+footer{text-align:center;font-size:11px;color:#8A7A85;padding:14px}
+@media print{.btn{display:none}body{background:#fff}main{padding:0}}
+@page{size:A4;margin:16mm 14mm 18mm}</style></head><body>
+<div class="bandeau"><div class="marque">TMK Performances</div><h1>Mémo — La retraite complémentaire (AGIRC-ARRCO)</h1><div class="sous">Les fondamentaux de la retraite · Séquence 4</div></div>
+<main><a class="btn" href="retraite_fondamentaux_m4_memo.pdf" download>Télécharger en PDF</a>
+<p>La retraite complémentaire prolonge la retraite de base : pour un salarié du privé, elle représente une part importante de la pension totale. Elle ne fonctionne pas par trimestres et salaire de référence, mais <b>par points</b>.</p>
+<h2>1 · Un régime unique, par points et par répartition</h2>
+<p>Depuis le <b>1er janvier 2019</b>, l'ARRCO (tous les salariés) et l'AGIRC (cadres) ont fusionné en un régime unique : l'<b>AGIRC-ARRCO</b>, obligatoire pour tous les salariés du privé, cadres comme non-cadres.</p>
+<p>Il fonctionne par <b>répartition</b> : les cotisations des actifs financent immédiatement les pensions. Il est <b>à cotisation définie</b>, mais pas à prestation définie : on sait ce que l'on verse, pas ce que l'on touchera, car la pension dépend de la valeur du point au moment du départ, qui peut évoluer, voire être gelée.</p>
+<h2>2 · Les cotisations : deux tranches</h2>
+<table><tr><th>Tranche</th><th>Part du salaire</th><th>Soit par mois</th><th>Taux de calcul</th><th>Taux effectif (× <span data-x="agirc_arrco_taux_appel" data-f="p">…</span>)</th></tr>
+<tr><td>Tranche 1</td><td>jusqu'à 1 PASS</td><td>jusqu'à <span data-x="pass/12" data-f="e0">…</span></td><td><span data-x="agirc_arrco_taux_calcul_t1" data-f="p">…</span></td><td><span data-x="round(agirc_arrco_taux_calcul_t1*agirc_arrco_taux_appel,4)" data-f="p">…</span></td></tr>
+<tr><td>Tranche 2</td><td>de 1 à <span data-x="agirc_arrco_t2_plafond_pass" data-f="n">…</span> PASS</td><td>de <span data-x="pass/12" data-f="e0">…</span> à <span data-x="agirc_arrco_t2_plafond_pass*pass/12" data-f="e0">…</span></td><td><span data-x="agirc_arrco_taux_calcul_t2" data-f="p">…</span></td><td><span data-x="round(agirc_arrco_taux_calcul_t2*agirc_arrco_taux_appel,4)" data-f="p">…</span></td></tr></table>
+<p>Les cotisations sont partagées entre l'employeur et le salarié ; c'est l'employeur qui les verse aux caisses. Le <b>taux de calcul</b> sert à acheter les points ; le <b>taux d'appel</b> majore la cotisation prélevée <b>sans créer de points</b>.</p>
+<h2>3 · L'acquisition des points</h2>
+<div class="formule">Points acquis = cotisation (au taux de calcul) ÷ valeur d'acquisition du point</div>
+<p>La valeur d'acquisition (prix d'achat du point) est de <b><span data-x="salaire_reference_point" data-f="n4">…</span> €</b>. Les points sont conservés tout au long de la carrière, même en cas de changement d'employeur ou de période sans emploi.</p>
+<h2>4 · Le calcul de la pension</h2>
+<div class="formule">Pension annuelle = nombre de points × valeur de service du point</div>
+<p>La valeur de service du point est de <b><span data-x="valeur_point_agirc_arrco" data-f="n4">…</span> €</b>. Exemple : 5 000 points donnent 5 000 × <span data-x="valeur_point_agirc_arrco" data-f="n4">…</span> = <b><span data-x="round(5000*valeur_point_agirc_arrco,2)" data-f="e2">…</span></b> par an, soit environ <span data-x="round(5000*valeur_point_agirc_arrco/12,2)" data-f="e2">…</span> par mois.</p>
+<h2>5 · Les points AGIRC des cadres</h2>
+<p>Les points AGIRC acquis avant 2019 ont été <b>convertis</b> en points AGIRC-ARRCO, selon un coefficient qui garantit l'équivalence de valeur : aucun droit n'a été perdu.</p>
+<div class="encadre"><b class="t">À retenir</b><ul><li>Un régime unique, par points, à cotisation définie et par répartition.</li><li>Cotisation sur deux tranches : jusqu'à 1 PASS, puis de 1 à <span data-x="agirc_arrco_t2_plafond_pass" data-f="n">…</span> PASS.</li><li>Points = cotisation ÷ valeur d'acquisition ; pension = points × valeur de service.</li><li>Les valeurs du point sont révisées chaque année (au 1er novembre pour la valeur de service).</li></ul></div>
+<p class="source">Montants et taux calculés à l'ouverture de la page (<span id="src">valeurs embarquées</span>).</p></main>
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+<script>
+const SB_URL="https://ibkvyjlglwufxvzxnysa.supabase.co", SB_KEY="sb_publishable_xUfZHSOHf4TnBRRyzU_qJA_TcXIMSKX", P={"pass": 48060, "tns_pass_n1": 47100, "taux_plein_base": 0.5, "decote_point_par_trimestre": 0.00625, "decote_trimestres_max": 20, "age_taux_plein_automatique": 67, "taux_plancher_base": 0.375, "surcote_taux_par_trimestre": 0.0125, "reversion_base_taux": 0.54, "reversion_comp_taux": 0.6, "reversion_base_age_min": 55, "reversion_comp_age_min": 55, "reversion_base_plafond_seul": 25001.6, "reversion_base_plafond_couple": 40002.56, "salaire_reference_point": 20.1877, "valeur_point_agirc_arrco": 1.4587, "coeff_net_vers_brut": 0.77, "per_taux_deduction": 0.1, "per_plancher_coef_pass": 0.1, "per_plafond_coef_pass": 8, "per_tns_taux_1": 0.1, "per_tns_taux_2": 0.15, "per_tns_borne_sup_pass": 8, "per_report_plafond_annees": 5, "per_report_plafond_annees_anterieur": 3, "agirc_arrco_taux_calcul_t1": 0.062, "agirc_arrco_taux_calcul_t2": 0.17, "agirc_arrco_taux_appel": 1.27, "agirc_arrco_t2_plafond_pass": 8, "majoration_enfants_taux": 0.1, "majoration_tierce_personne_taux": 0.4, "orphelin_base_taux": 0.54, "orphelin_comp_taux": 0.5, "majoration_trimestres_maternite": 4, "majoration_trimestres_education": 4, "sam_nb_annees": 25, "duree_ref_2_age_ans": 62, "duree_ref_2_trimestres": 167, "duree_ref_10_trimestres": 172, "duree_ref_13_age_ans": 64};
+let SOURCE='valeurs embarquées';
+const fr=(x,d)=>Number(x).toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const F={e0:x=>fr(Math.round(x),0)+' €',e2:x=>fr(x,2)+' €',n:x=>Number(x).toLocaleString('fr-FR',{maximumFractionDigits:4}),
+  n0:x=>fr(Math.round(x),0),n2:x=>fr(x,2),n4:x=>fr(x,4),p:x=>Number(+(x*100).toFixed(4)).toLocaleString('fr-FR',{maximumFractionDigits:3})+' %'};
+const round=(x,d=0)=>Math.round(x*10**d)/10**d, least=Math.min, greatest=Math.max, floor=Math.floor;
+function calculer(){
+  document.querySelectorAll('[data-x]').forEach(el=>{
+    try{const f=new Function(...Object.keys(P),'round','least','greatest','floor','return ('+el.dataset.x+');');
+        const v=f(...Object.values(P),round,least,greatest,floor); el.textContent=(F[el.dataset.f]||F.n)(v);}
+    catch(e){el.textContent='—';}
+  });
+  const s=document.getElementById('src'); if(s) s.textContent=SOURCE;
+}
+async function charger(){
+  calculer();
+  try{
+    const tabs=['parametres_parcours','parametres_prevoyance','parametres_epargne','parametres_tns'];
+    const r=await Promise.all(tabs.map(t=>fetch(SB_URL+'/rest/v1/'+t+'?select=cle,valeur&apikey='+encodeURIComponent(SB_KEY)).then(x=>{if(!x.ok)throw 0;return x.json();})));
+    let n=0; r.flat().forEach(o=>{ if(o.cle in P && o.valeur!==null){P[o.cle]=Number(o.valeur);n++;} });
+    try{const g=await fetch(SB_URL+'/rest/v1/duree_reference?select=id,age_legal,age_legal_ref,trimestres,trimestres_ref&apikey='+encodeURIComponent(SB_KEY)).then(x=>{if(!x.ok)throw 0;return x.json();});
+    const age=t=>{const m=/(\d+)\s*ans(?:[^\d]*(\d+)\s*mois)?/.exec(t||'');return m?[+m[1],+(m[2]||0)]:null;};
+    g.forEach(o=>{const b='duree_ref_'+o.id+'_', a=age(o.age_legal), ar=age(o.age_legal_ref);
+      const v={trimestres:o.trimestres,trimestres_ref:o.trimestres_ref,age_ans:a&&a[0],age_mois:a&&a[1],age_ref_ans:ar&&ar[0],age_ref_mois:ar&&ar[1]};
+      for(const k in v){ if((b+k) in P && v[k]!==null && v[k]!==undefined){P[b+k]=Number(v[k]);n++;} }});}catch(e){}
+    if(n) SOURCE='valeurs en vigueur, lues dans les paramètres du parcours';
+  }catch(e){}
+  calculer();
+}
+charger();
+</script></body></html>
